@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy World Teacher's Day!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="sakura-bg"></div>
+  <button id="playButton">Play Audio</button>
+  <div class="body">
+    <div class="birthdayCard">
+      <div class="cardFront"><h3 class="happy">Happy World Teacher's Day!</h3>
+        <div class="image">
+          <img src="Randy.jpg" alt="image">
+        </div>
+      </div>
+      <div class="cardInside">
+        <div class="rose rose-tl">
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="19" cy="19" r="13" fill="#e63946"/>
+            <path d="M19 6 Q22 14 32 14 Q24 19 29 32 Q19 26 9 32 Q14 19 6 14 Q16 14 19 6 Z" fill="#f28482"/>
+            <ellipse cx="19" cy="19" rx="7" ry="7" fill="#fff" fill-opacity="0.08"/>
+          </svg>
+        </div>
+        <div class="rose rose-tr">
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="19" cy="19" r="13" fill="#e63946"/>
+            <path d="M19 6 Q22 14 32 14 Q24 19 29 32 Q19 26 9 32 Q14 19 6 14 Q16 14 19 6 Z" fill="#f28482"/>
+            <ellipse cx="19" cy="19" rx="7" ry="7" fill="#fff" fill-opacity="0.08"/>
+          </svg>
+        </div>
+        <div class="rose rose-bl">
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="19" cy="19" r="13" fill="#e63946"/>
+            <path d="M19 6 Q22 14 32 14 Q24 19 29 32 Q19 26 9 32 Q14 19 6 14 Q16 14 19 6 Z" fill="#f28482"/>
+            <ellipse cx="19" cy="19" rx="7" ry="7" fill="#fff" fill-opacity="0.08"/>
+          </svg>
+        </div>
+        <div class="rose rose-br">
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="19" cy="19" r="13" fill="#e63946"/>
+            <path d="M19 6 Q22 14 32 14 Q24 19 29 32 Q19 26 9 32 Q14 19 6 14 Q16 14 19 6 Z" fill="#f28482"/>
+            <ellipse cx="19" cy="19" rx="7" ry="7" fill="#fff" fill-opacity="0.08"/>
+          </svg>
+        </div>
+        <h3 class="back">HAPPY TEACHER'S DAY SIR RANDY D. BELLO</h3>
+        <p contenteditable="true">Dear sir Randy,</p> 
+        <p contenteditable="true">Sir maraming Salamat po saiyong mga ginnawa saamin, ty sa pag giude saamon malampasan ini na course, Padayon kala permi sir saamon sa walang sawang pag-supporta sir! We lab u sir!</p>
+        <p contenteditable="true" class="name">Kiero</p>
+      </div>
+    </div>
+  </div>
+  <audio id="audio" src="salamat.mp3"></audio>
+  <script src="main.js"></script>
+  <script src="sakura.js"></script>
+  <script src="fox.js"></script>
+  <script src="birds.js"></script>
+</body>
+</html>
+<script>
+
+document.addEventListener("DOMContentLoaded", function() {
+  const audio = document.getElementById("audio");
+  const playButton = document.getElementById("playButton");
+  
+  playButton.addEventListener("click", function() {
+    if (audio.paused) {
+      audio.play();
+      playButton.textContent = "Pause Audio";
+    } else {
+      audio.pause();
+      playButton.textContent = "Play Audio";
+    }
+  });
+});
+
+</script>
